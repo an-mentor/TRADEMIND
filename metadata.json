@@ -1,0 +1,5 @@
+{
+  "name": "MindMap AI",
+  "description": "An intelligent mind map generator and visualizer inspired by Google NotebookLM, powered by Gemini.",
+  "requestFramePermissions": []
+}
